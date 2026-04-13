@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modular — Identidad Visual y Manual de Marca</title>
+<meta name="description" content="Modular es un ciclo de música electrónica progresiva de Santiago del Estero, Argentina. Este documento define la identidad visual completa para uso en generación de contenido con IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black:   #040404;
+    --white:   #FFFFFF;
+    --silver:  #AAAAAA;
+    --gray:    #CCCCCC;
+    --grid:    #111111;
+    --surface: #0C0C0C;
+    --border:  #1A1A1A;
+
+    /* T01 accent */
+    --accent:  #2A6FFF;
+
+    --font: 'Space Grotesk', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: var(--font);
+    font-weight: 300;
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* ── LAYOUT ── */
+  .container { max-width: 900px; margin: 0 auto; padding: 0 32px; }
+  .section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+  .section:last-child { border-bottom: none; }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--black);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo-lockup { display: flex; align-items: center; gap: 12px; }
+  .logo-iso {
+    width: 32px; height: 24px;
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo-iso svg { width: 20px; height: 14px; }
+  .logo-word {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: var(--white);
+    text-transform: uppercase;
+  }
+  .header-tag {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 96px 0 72px;
+    border-bottom: 1px solid var(--border);
+  }
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 5px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 24px;
+  }
+  .hero-title {
+    font-size: clamp(48px, 8vw, 80px);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -2px;
+    color: var(--white);
+    margin-bottom: 32px;
+  }
+  .hero-body {
+    font-size: 16px;
+    color: var(--silver);
+    max-width: 560px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+  }
+  .hero-meta {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .meta-item { }
+  .meta-label {
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 4px;
+  }
+  .meta-value {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--white);
+    letter-spacing: 1px;
+  }
+  .accent-bar {
+    width: 48px;
+    height: 2px;
+    background: var(--accent);
+    margin-bottom: 32px;
+  }
+
+  /* ── SECTION TITLES ── */
+  .section-eyebrow {
+    font-size: 8px;
+    letter-spacing: 4px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -0.5px;
+    margin-bottom: 24px;
+  }
+  .section-body {
+    font-size: 14px;
+    color: var(--silver);
+    max-width: 640px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+  }
+  .divider { width: 100%; height: 1px; background: var(--border); margin: 40px 0; }
+
+  /* ── PILLARS ── */
+  .pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .pillar {
+    background: var(--surface);
+    padding: 28px;
+    border: 1px solid var(--border);
+    position: relative;
+  }
+  .pillar::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--accent);
+  }
+  .pillar-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  .pillar-body {
+    font-size: 13px;
+    color: var(--silver);
+    line-height: 1.7;
+  }
+
+  /* ── COLOR PALETTE ── */
+  .palette-section { }
+  .palette-fixed {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+  }
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .swatch-block {
+    width: 80px;
+    height: 80px;
+    border-radius: 1px;
+  }
+  .swatch-name {
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--white);
+    letter-spacing: 1px;
+  }
+  .swatch-hex {
+    font-size: 9px;
+    color: var(--silver);
+    letter-spacing: 1px;
+    font-weight: 300;
+  }
+  .swatch-role {
+    font-size: 8px;
+    color: var(--gray);
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+  }
+  .fixed-badge {
+    font-size: 7px;
+    letter-spacing: 2px;
+    color: var(--silver);
+    border: 1px solid var(--border);
+    padding: 2px 7px;
+    text-transform: uppercase;
+    font-weight: 300;
+    display: inline-block;
+    margin-top: 4px;
+  }
+  .var-badge {
+    font-size: 7px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 2px 7px;
+    text-transform: uppercase;
+    font-weight: 300;
+    display: inline-block;
+    margin-top: 4px;
+  }
+
+  /* ── SEASON GRID ── */
+  .seasons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-top: 24px; }
+  .season-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .season-bar { height: 8px; }
+  .season-inner { padding: 16px; }
+  .season-name {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .season-hex {
+    font-size: 9px;
+    color: var(--silver);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+  .season-tones { display: flex; gap: 2px; }
+  .tone { height: 20px; flex: 1; border-radius: 0; }
+  .season-vols {
+    display: flex;
+    gap: 2px;
+    margin-top: 4px;
+  }
+  .vol-label {
+    font-size: 7px;
+    color: var(--gray);
+    flex: 1;
+    text-align: center;
+  }
+
+  /* ── TEXT SCALE ── */
+  .text-scale { display: flex; flex-direction: column; gap: 0; }
+  .scale-row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .scale-row:last-child { border-bottom: none; }
+  .scale-meta { width: 140px; flex-shrink: 0; }
+  .scale-level {
+    font-size: 8px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 2px;
+  }
+  .scale-spec {
+    font-size: 9px;
+    color: var(--gray);
+    letter-spacing: 1px;
+  }
+  .scale-sample { flex: 1; }
+  .scale-use {
+    font-size: 9px;
+    color: var(--gray);
+    width: 180px;
+    flex-shrink: 0;
+    line-height: 1.5;
+  }
+
+  /* ── GRAPHIC ELEMENTS ── */
+  .elements-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+  .element-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 24px;
+  }
+  .element-demo {
+    height: 80px;
+    background: var(--black);
+    border: 1px solid var(--border);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+  }
+  .demo-vbar {
+    width: 2.5px;
+    height: 100%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+  .demo-content { padding: 12px; }
+  .demo-hline {
+    width: 60%;
+    height: 0.5px;
+    background: #1A1A1A;
+    position: absolute;
+    top: 50%;
+    left: 12px;
+  }
+  .demo-vol {
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    position: absolute;
+    top: 12px;
+    left: 12px;
+  }
+  .element-name {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .element-desc {
+    font-size: 11px;
+    color: var(--silver);
+    line-height: 1.7;
+  }
+
+  /* ── TYPOGRAPHY BLOCK ── */
+  .typo-display {
+    font-size: 56px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -1px;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .typo-family {
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 32px;
+  }
+  .typo-weights { display: flex; flex-direction: column; gap: 12px; }
+  .weight-row {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .weight-label {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: var(--gray);
+    text-transform: uppercase;
+    width: 100px;
+    flex-shrink: 0;
+  }
+  .weight-sample { flex: 1; }
+  .weight-use {
+    font-size: 9px;
+    color: var(--gray);
+    width: 200px;
+    flex-shrink: 0;
+  }
+
+  /* ── RULES ── */
+  .rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .rule-block {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 24px;
+  }
+  .rule-block.ok { border-top: 2px solid #33AA66; }
+  .rule-block.no { border-top: 2px solid #CC2233; }
+  .rule-header {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+  .rule-header.ok { color: #33AA66; }
+  .rule-header.no { color: #CC2233; }
+  .rule-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .rule-list li {
+    font-size: 12px;
+    color: var(--silver);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+  }
+  .rule-list li::before { content: '—'; color: var(--border); flex-shrink: 0; }
+  .rule-block.ok .rule-list li::before { color: #33AA66; }
+  .rule-block.no .rule-list li::before { color: #CC2233; }
+
+  /* ── EVENT BLOCK ── */
+  .event-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    padding: 40px;
+  }
+  .event-vol {
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 16px;
+  }
+  .event-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -1px;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .event-sub {
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--accent);
+    letter-spacing: 1px;
+    margin-bottom: 32px;
+  }
+  .event-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+  }
+  .event-detail-label {
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 6px;
+  }
+  .event-detail-value {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--white);
+    line-height: 1.4;
+  }
+
+  /* ── PROMPTS SECTION ── */
+  .prompt-tabs { display: flex; gap: 2px; margin-bottom: 2px; }
+  .prompt-tab {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--silver);
+    font-family: var(--font);
+    cursor: default;
+  }
+  .prompt-tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--white);
+    font-weight: 500;
+  }
+  .prompt-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 32px;
+    margin-bottom: 2px;
+  }
+  .prompt-label {
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .prompt-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .prompt-text {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.9;
+    white-space: pre-wrap;
+    font-family: var(--font);
+  }
+  .prompt-text strong {
+    color: var(--white);
+    font-weight: 500;
+  }
+  .prompt-note {
+    font-size: 11px;
+    color: var(--gray);
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    line-height: 1.7;
+  }
+
+  /* ── TONE ── */
+  .tone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .tone-block {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 20px;
+  }
+  .tone-title {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--silver);
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+  .tone-examples { display: flex; flex-direction: column; gap: 6px; }
+  .tone-ex {
+    font-size: 12px;
+    color: var(--silver);
+    padding: 8px 12px;
+    background: var(--black);
+    border: 1px solid var(--border);
+  }
+  .tone-ex.good { border-left: 2px solid #33AA66; color: var(--white); }
+  .tone-ex.bad  { border-left: 2px solid #CC2233; }
+
+  /* ── CONTRAST DEMO ── */
+  .contrast-row { display: flex; gap: 2px; flex-wrap: wrap; }
+  .contrast-chip {
+    padding: 10px 16px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    min-width: 180px;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    padding: 40px 0;
+    border-top: 1px solid var(--border);
+    margin-top: 0;
+  }
+  .footer-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .footer-copy {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--border);
+    text-transform: uppercase;
+    font-weight: 300;
+  }
+  .footer-tag {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+  }
+
+  /* ── NAV ── */
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 24px 28px;
+    margin-bottom: 0;
+  }
+  .toc-title {
+    font-size: 8px;
+    letter-spacing: 4px;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 16px;
+  }
+  .toc-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 40px;
+  }
+  .toc-list a {
+    font-size: 12px;
+    color: var(--silver);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: color 0.15s;
+  }
+  .toc-list a:hover { color: var(--white); }
+  .toc-num {
+    font-size: 8px;
+    color: var(--accent);
+    font-weight: 700;
+    min-width: 20px;
+  }
+
+  @media (max-width: 640px) {
+    .pillars, .seasons, .rules-grid, .tone-grid, .elements-grid, .toc-list {
+      grid-template-columns: 1fr;
+    }
+    .event-details { grid-template-columns: 1fr; }
+    .hero-title { font-size: 40px; }
+    .event-title { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <div class="header-inner">
+    <div class="logo-lockup">
+      <div class="logo-iso">
+        <svg viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 32 L18 8 L26 24 L32 12 L40 28 L50 28 L56 28" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="logo-word">Modular</span>
+    </div>
+    <span class="header-tag">Brand Identity Document · 2025</span>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<div class="container">
+  <section class="hero">
+    <div class="hero-eyebrow">Documento de identidad visual — optimizado para generación IA</div>
+    <h1 class="hero-title">Modular</h1>
+    <div class="accent-bar"></div>
+    <p class="hero-body">
+      Modular es un ciclo de música electrónica progresiva con base en Santiago del Estero, Argentina. Este documento define la identidad visual completa de la marca: paleta de color, tipografía, elementos gráficos, tono de comunicación y sistema de aplicación. Está diseñado para que herramientas de generación de contenido con IA puedan aprender y replicar fielmente el estilo visual de la marca.
+    </p>
+    <div class="hero-meta">
+      <div class="meta-item">
+        <div class="meta-label">Categoría</div>
+        <div class="meta-value">Música electrónica progresiva</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Base</div>
+        <div class="meta-value">Santiago del Estero, Argentina</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Formato</div>
+        <div class="meta-value">Ciclo de eventos periódicos</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Temporada activa</div>
+        <div class="meta-value">T01 — Azul / Cian</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ÍNDICE ═══ -->
+  <section class="section">
+    <div class="toc">
+      <div class="toc-title">Contenido de este documento</div>
+      <ul class="toc-list">
+        <li><a href="#filosofia"><span class="toc-num">01</span>Filosofía de marca</a></li>
+        <li><a href="#identidad"><span class="toc-num">02</span>Identidad visual</a></li>
+        <li><a href="#tipografia"><span class="toc-num">03</span>Tipografía</a></li>
+        <li><a href="#color"><span class="toc-num">04</span>Paleta de color</a></li>
+        <li><a href="#temporadas"><span class="toc-num">05</span>Sistema de temporadas</a></li>
+        <li><a href="#texto"><span class="toc-num">06</span>Escala de texto</a></li>
+        <li><a href="#elementos"><span class="toc-num">07</span>Elementos gráficos</a></li>
+        <li><a href="#tono"><span class="toc-num">08</span>Tono de comunicación</a></li>
+        <li><a href="#reglas"><span class="toc-num">09</span>Usos correctos e incorrectos</a></li>
+        <li><a href="#evento"><span class="toc-num">10</span>Primer evento — Vol.01</a></li>
+        <li><a href="#prompts"><span class="toc-num">11</span>Prompts para generación IA</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══ 01 FILOSOFÍA ═══ -->
+  <section class="section" id="filosofia">
+    <div class="section-eyebrow">01</div>
+    <h2 class="section-title">Filosofía de marca</h2>
+    <p class="section-body">Modular no es un festival global. Es un ciclo local de una comunidad real. La identidad lo refleja sin pretensiones: directa, austera, sin efectos. El negro es el espacio desde el que habla la música. El color es la señal que identifica cada momento.</p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-title">Austeridad</div>
+        <div class="pillar-body">La identidad no compite con el contenido. Sin ornamento, sin textura, sin gradientes, sin efectos visuales. Solo tipografía, jerarquía y color.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">Directa</div>
+        <div class="pillar-body">Cada pieza comunica una sola cosa. El oyente entiende en dos segundos qué pasa, cuándo y dónde. Sin relleno, sin lenguaje de hype.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">Sistema</div>
+        <div class="pillar-body">La marca no es un logo. Es un conjunto de reglas que cualquier miembro del equipo puede aplicar con coherencia. Todo es replicable.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">Comunidad</div>
+        <div class="pillar-body">Modular es una comunidad local de música electrónica en Santiago del Estero. La identidad refleja cercanía y pertenencia, no aspiracionalismo.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 02 IDENTIDAD ═══ -->
+  <section class="section" id="identidad">
+    <div class="section-eyebrow">02</div>
+    <h2 class="section-title">Identidad visual</h2>
+    <p class="section-body">El isologotipo de Modular está compuesto por un isotipo (ícono de onda / señal de frecuencia) y el logotipo "MODULAR" en tipografía bold con tracking amplio. Ambos elementos siempre en blanco puro sobre fondo negro. Nunca en color de acento.</p>
+
+    <div class="divider"></div>
+
+    <div style="background: var(--surface); border: 1px solid var(--border); padding: 40px; display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
+      <div style="background: var(--black); border: 1px solid var(--border); padding: 24px 32px; display: flex; align-items: center; gap: 14px; flex: 1; min-width: 220px;">
+        <svg width="36" height="24" viewBox="0 0 60 40" fill="none">
+          <path d="M6 32 L18 8 L26 24 L32 12 L40 28 L50 28 L56 28" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span style="font-size: 22px; font-weight: 700; letter-spacing: 5px; color: #fff;">MODULAR</span>
+      </div>
+      <div style="background: #FFFFFF; padding: 24px 32px; display: flex; align-items: center; gap: 14px; flex: 1; min-width: 220px;">
+        <svg width="36" height="24" viewBox="0 0 60 40" fill="none">
+          <path d="M6 32 L18 8 L26 24 L32 12 L40 28 L50 28 L56 28" stroke="#040404" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span style="font-size: 22px; font-weight: 700; letter-spacing: 5px; color: #040404;">MODULAR</span>
+      </div>
+    </div>
+    <div style="display: flex; gap: 40px; margin-top: 8px;">
+      <span style="font-size: 10px; color: var(--gray); letter-spacing: 1px; flex: 1; text-align: center;">Positivo — uso principal</span>
+      <span style="font-size: 10px; color: var(--gray); letter-spacing: 1px; flex: 1; text-align: center;">Negativo — fondos claros</span>
+    </div>
+
+    <div class="divider"></div>
+    <p style="font-size: 12px; color: var(--silver); line-height: 1.8;">
+      <strong style="color: var(--white);">Zona de respeto:</strong> mantener siempre un espacio libre equivalente a la altura de la "M" del logotipo en todos los lados del isologotipo.<br>
+      <strong style="color: var(--white);">Tamaño mínimo:</strong> 20mm de ancho en impreso / 80px de ancho en digital.<br>
+      <strong style="color: var(--white);">Isotipo solo:</strong> puede usarse sin el logotipo únicamente en contextos de marca de agua o avatar de red social.
+    </p>
+  </section>
+
+  <!-- ═══ 03 TIPOGRAFÍA ═══ -->
+  <section class="section" id="tipografia">
+    <div class="section-eyebrow">03</div>
+    <h2 class="section-title">Tipografía</h2>
+    <p class="section-body">Una sola familia tipográfica en toda la marca. Sin excepciones. La consistencia tipográfica es parte del sistema de identidad.</p>
+
+    <div class="typo-display">Modular</div>
+    <div class="typo-family">Space Grotesk · Familia única</div>
+
+    <div class="typo-weights">
+      <div class="weight-row">
+        <div class="weight-label">Bold · 700</div>
+        <div class="weight-sample" style="font-size: 22px; font-weight: 700; color: var(--white);">DKMNTL / VOL.01</div>
+        <div class="weight-use">Nombres de artistas, título del ciclo, número de volumen</div>
+      </div>
+      <div class="weight-row">
+        <div class="weight-label">Medium · 500</div>
+        <div class="weight-sample" style="font-size: 16px; font-weight: 500; color: var(--silver);">Sábado 30 Abril · Complejo Cayococo</div>
+        <div class="weight-use">Fecha, lugar, hora, datos del evento</div>
+      </div>
+      <div class="weight-row">
+        <div class="weight-label">Light · 300</div>
+        <div class="weight-sample" style="font-size: 13px; font-weight: 300; color: var(--gray);">23:59 · Entrada libre · @modular.sde</div>
+        <div class="weight-use">Texto de apoyo, handle, información secundaria</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 04 COLOR ═══ -->
+  <section class="section" id="color">
+    <div class="section-eyebrow">04</div>
+    <h2 class="section-title">Paleta de color</h2>
+    <p class="section-body">Tres colores fijos más un acento variable. El acento cambia por temporada y por edición dentro de la temporada. Nunca se usa más de un color de acento en una misma pieza.</p>
+
+    <div style="margin-bottom: 12px; font-size: 10px; letter-spacing: 2px; color: var(--accent); text-transform: uppercase;">Base fija — siempre presente</div>
+    <div class="palette-fixed">
+      <div class="swatch">
+        <div class="swatch-block" style="background: #040404; border: 1px solid #1A1A1A;"></div>
+        <div class="swatch-name">Negro</div>
+        <div class="swatch-hex">#040404</div>
+        <div class="swatch-role">Fondo principal · siempre negro puro</div>
+        <span class="fixed-badge">FIJO</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background: #FFFFFF;"></div>
+        <div class="swatch-name">Blanco</div>
+        <div class="swatch-hex">#FFFFFF</div>
+        <div class="swatch-role">Títulos · logotipo · texto principal</div>
+        <span class="fixed-badge">FIJO</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background: #AAAAAA;"></div>
+        <div class="swatch-name">Plata</div>
+        <div class="swatch-hex">#AAAAAA</div>
+        <div class="swatch-role">Texto secundario · fecha · lugar · hora</div>
+        <span class="fixed-badge">FIJO</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background: #2A6FFF;"></div>
+        <div class="swatch-name">Azul T01</div>
+        <div class="swatch-hex">#2A6FFF</div>
+        <div class="swatch-role">Acento activo · Temporada 01</div>
+        <span class="var-badge">VARIABLE</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div style="margin-bottom: 12px; font-size: 10px; letter-spacing: 2px; color: var(--accent); text-transform: uppercase;">Regla de contraste — siempre aplicada</div>
+    <div class="contrast-row">
+      <div class="contrast-chip" style="background: #2A6FFF; color: #FFFFFF;">T01 · Texto en blanco</div>
+      <div class="contrast-chip" style="background: #CC2233; color: #FFFFFF;">T02 · Texto en blanco</div>
+      <div class="contrast-chip" style="background: #228855; color: #FFFFFF;">T03 · Texto en blanco</div>
+      <div class="contrast-chip" style="background: #7733CC; color: #FFFFFF;">T04 · Texto en blanco</div>
+    </div>
+    <p style="font-size: 11px; color: var(--gray); margin-top: 12px; line-height: 1.7;">Cuando el fondo es el color de acento, el texto es siempre blanco puro. Nunca negro sobre color saturado.</p>
+  </section>
+
+  <!-- ═══ 05 TEMPORADAS ═══ -->
+  <section class="section" id="temporadas">
+    <div class="section-eyebrow">05</div>
+    <h2 class="section-title">Sistema de temporadas y ediciones</h2>
+    <p class="section-body">La marca opera en dos niveles de variación de color. La temporada define la familia cromática del ciclo. Dentro de cada temporada, cada edición (Vol.) toma un tono distinto. La estructura de layout y los elementos gráficos son idénticos en todas las temporadas.</p>
+
+    <div class="seasons">
+      <div class="season-card">
+        <div class="season-bar" style="background: #2A6FFF;"></div>
+        <div class="season-inner">
+          <div class="season-name">T01 · Azul</div>
+          <div class="season-hex">#2A6FFF · ACTIVA</div>
+          <div class="season-tones">
+            <div class="tone" style="background:#1A4FFF;"></div>
+            <div class="tone" style="background:#2A6FFF;"></div>
+            <div class="tone" style="background:#0088AA;"></div>
+            <div class="tone" style="background:#00AACC;"></div>
+            <div class="tone" style="background:#4455CC;"></div>
+          </div>
+          <div class="season-vols">
+            <span class="vol-label">V1</span><span class="vol-label">V2</span>
+            <span class="vol-label">V3</span><span class="vol-label">V4</span>
+            <span class="vol-label">V5</span>
+          </div>
+        </div>
+      </div>
+      <div class="season-card">
+        <div class="season-bar" style="background: #CC2233;"></div>
+        <div class="season-inner">
+          <div class="season-name">T02 · Rojo</div>
+          <div class="season-hex">#CC2233</div>
+          <div class="season-tones">
+            <div class="tone" style="background:#AA1122;"></div>
+            <div class="tone" style="background:#CC2233;"></div>
+            <div class="tone" style="background:#DD4444;"></div>
+            <div class="tone" style="background:#CC4433;"></div>
+            <div class="tone" style="background:#EE6655;"></div>
+          </div>
+          <div class="season-vols">
+            <span class="vol-label">V6</span><span class="vol-label">V7</span>
+            <span class="vol-label">V8</span><span class="vol-label">V9</span>
+            <span class="vol-label">V10</span>
+          </div>
+        </div>
+      </div>
+      <div class="season-card">
+        <div class="season-bar" style="background: #228855;"></div>
+        <div class="season-inner">
+          <div class="season-name">T03 · Verde</div>
+          <div class="season-hex">#228855</div>
+          <div class="season-tones">
+            <div class="tone" style="background:#115533;"></div>
+            <div class="tone" style="background:#228855;"></div>
+            <div class="tone" style="background:#33AA66;"></div>
+            <div class="tone" style="background:#44BB77;"></div>
+            <div class="tone" style="background:#2A9966;"></div>
+          </div>
+          <div class="season-vols">
+            <span class="vol-label">V11</span><span class="vol-label">V12</span>
+            <span class="vol-label">V13</span><span class="vol-label">V14</span>
+            <span class="vol-label">V15</span>
+          </div>
+        </div>
+      </div>
+      <div class="season-card">
+        <div class="season-bar" style="background: #7733CC;"></div>
+        <div class="season-inner">
+          <div class="season-name">T04 · Violeta</div>
+          <div class="season-hex">#7733CC</div>
+          <div class="season-tones">
+            <div class="tone" style="background:#551199;"></div>
+            <div class="tone" style="background:#7733CC;"></div>
+            <div class="tone" style="background:#9944DD;"></div>
+            <div class="tone" style="background:#AA55EE;"></div>
+            <div class="tone" style="background:#6622AA;"></div>
+          </div>
+          <div class="season-vols">
+            <span class="vol-label">V16</span><span class="vol-label">V17</span>
+            <span class="vol-label">V18</span><span class="vol-label">V19</span>
+            <span class="vol-label">V20</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 06 ESCALA TEXTO ═══ -->
+  <section class="section" id="texto">
+    <div class="section-eyebrow">06</div>
+    <h2 class="section-title">Escala de texto y contraste</h2>
+    <p class="section-body">Todos los textos son blancos o grises claros sobre fondo negro. No existe texto oscuro sobre fondo negro. La jerarquía se construye con tamaño y peso, no con colores oscuros.</p>
+
+    <div class="text-scale">
+      <div class="scale-row">
+        <div class="scale-meta">
+          <div class="scale-level" style="color: var(--accent);">Nivel 1 · Primario</div>
+          <div class="scale-spec">#FFFFFF · Bold</div>
+        </div>
+        <div class="scale-sample" style="font-size: 28px; font-weight: 700; color: #FFFFFF;">DKMNTL</div>
+        <div class="scale-use">Artistas principales, título del ciclo, nombre del Vol.</div>
+      </div>
+      <div class="scale-row">
+        <div class="scale-meta">
+          <div class="scale-level" style="color: var(--accent);">Nivel 2 · Secundario</div>
+          <div class="scale-spec">#AAAAAA · Medium</div>
+        </div>
+        <div class="scale-sample" style="font-size: 16px; font-weight: 500; color: #AAAAAA;">Jue 30 Abr · Complejo Cayococo</div>
+        <div class="scale-use">Fecha, lugar, hora</div>
+      </div>
+      <div class="scale-row">
+        <div class="scale-meta">
+          <div class="scale-level" style="color: var(--accent);">Nivel 3 · Terciario</div>
+          <div class="scale-spec">#CCCCCC · Light</div>
+        </div>
+        <div class="scale-sample" style="font-size: 12px; font-weight: 300; color: #CCCCCC;">ENTRADA LIBRE · 23:59 hs · Santiago del Estero</div>
+        <div class="scale-use">Datos de soporte, etiquetas</div>
+      </div>
+      <div class="scale-row">
+        <div class="scale-meta">
+          <div class="scale-level" style="color: var(--accent);">Nivel 4 · Decorativo</div>
+          <div class="scale-spec">#2A2A2A · Light</div>
+        </div>
+        <div class="scale-sample" style="font-size: 11px; font-weight: 300; color: #2A2A2A;">@modular.sde</div>
+        <div class="scale-use">Handle, casi invisible, elemento de cierre</div>
+      </div>
+      <div class="scale-row">
+        <div class="scale-meta">
+          <div class="scale-level" style="color: var(--accent);">Acento</div>
+          <div class="scale-spec">#2A6FFF · Light</div>
+        </div>
+        <div class="scale-sample" style="font-size: 11px; font-weight: 300; color: #2A6FFF; letter-spacing: 3px; text-transform: uppercase;">VOL.01 · TEMPORADA 01 · 30 ABR</div>
+        <div class="scale-use">Etiqueta de edición, artista secundario</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 07 ELEMENTOS ═══ -->
+  <section class="section" id="elementos">
+    <div class="section-eyebrow">07</div>
+    <h2 class="section-title">Elementos gráficos</h2>
+    <p class="section-body">Solo tres elementos gráficos. No se agregan más. Su presencia sistemática en todas las piezas es lo que construye el lenguaje visual de Modular.</p>
+
+    <div class="elements-grid">
+      <div class="element-card">
+        <div class="element-demo">
+          <div class="demo-vbar"></div>
+          <div class="demo-content">
+            <div style="font-size: 14px; font-weight: 700; color: #fff;">DKMNTL</div>
+            <div style="font-size: 10px; color: #2A6FFF; margin-top: 4px;">Ø [Phase]</div>
+          </div>
+        </div>
+        <div class="element-name">Barra lateral</div>
+        <div class="element-desc">Rectángulo vertical de 2.5px en el borde izquierdo de cada post. Color: acento de la edición activa. Presente en todos los formatos.</div>
+      </div>
+      <div class="element-card">
+        <div class="element-demo" style="flex-direction: column; justify-content: center; align-items: flex-start; padding: 16px;">
+          <div style="font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 8px;">DKMNTL</div>
+          <div class="demo-hline" style="position: relative; width: 80%; height: 0.5px; background: #1A1A1A; margin-bottom: 8px;"></div>
+          <div style="font-size: 10px; color: #2A6FFF;">Lulu Sfeir B2B Agustin Petros</div>
+        </div>
+        <div class="element-name">Línea divisoria</div>
+        <div class="element-desc">Línea horizontal de 0.5px entre bloques de contenido. Color: #1A1A1A. Separa artistas, separa datos de evento. No decorativa — estructural.</div>
+      </div>
+      <div class="element-card">
+        <div class="element-demo" style="flex-direction: column; justify-content: center; align-items: flex-start; padding: 16px;">
+          <div class="demo-vol" style="position: relative; top: auto; left: auto; margin-bottom: 8px;">VOL.01 · 30 ABR</div>
+          <div style="font-size: 14px; font-weight: 700; color: #fff;">DKMNTL</div>
+        </div>
+        <div class="element-name">Etiqueta de volumen</div>
+        <div class="element-desc">Texto en mayúscula con tracking amplio en color de acento. Formato: "VOL.XX" o "TEMPORADA 01 · VOL.01". Siempre presente, primer elemento de jerarquía.</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <p style="font-size: 12px; color: var(--silver); line-height: 1.8;">
+      <strong style="color: var(--white);">Lo que NO forma parte del sistema:</strong> texturas, patrones de fondo, marcos decorativos, iconografía, ilustraciones, degradados, efectos de luz, fuentes distintas a Space Grotesk, más de un color de acento por pieza.
+    </p>
+  </section>
+
+  <!-- ═══ 08 TONO ═══ -->
+  <section class="section" id="tono">
+    <div class="section-eyebrow">08</div>
+    <h2 class="section-title">Tono de comunicación</h2>
+    <p class="section-body">Directo. Cercano. Sin pretensiones. Modular habla como una comunidad local, no como un festival global. Sin lenguaje de hype, sin promesas de experiencias, sin signos de exclamación.</p>
+
+    <div class="tone-grid">
+      <div class="tone-block">
+        <div class="tone-title" style="color: #33AA66;">Así SÍ hablamos</div>
+        <div class="tone-examples">
+          <div class="tone-ex good">Modular Vol.01 — jueves.</div>
+          <div class="tone-ex good">Entrada libre. Traé amigos.</div>
+          <div class="tone-ex good">Lulu Sfeir B2B Agustin Petros esta noche.</div>
+          <div class="tone-ex good">Nos vemos en Cayococo.</div>
+          <div class="tone-ex good">Progresivo. Nuestro.</div>
+        </div>
+      </div>
+      <div class="tone-block">
+        <div class="tone-title" style="color: #CC2233;">Así NO hablamos</div>
+        <div class="tone-examples">
+          <div class="tone-ex bad">Una experiencia única e irrepetible.</div>
+          <div class="tone-ex bad">El evento del año te espera.</div>
+          <div class="tone-ex bad">No te quedes afuera de esto.</div>
+          <div class="tone-ex bad">Vibras / energías / flow.</div>
+          <div class="tone-ex bad">¡¡¡ESTA NOCHE!!!</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2px;">
+      <div style="background: var(--surface); border: 1px solid var(--border); padding: 20px;">
+        <div style="font-size: 8px; letter-spacing: 3px; color: var(--accent); text-transform: uppercase; margin-bottom: 12px; font-weight: 500;">Principios de escritura</div>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px;">
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Oraciones cortas. Una idea por frase.</li>
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Sin signos de exclamación.</li>
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Datos primero: quién, cuándo, dónde.</li>
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Minúscula en copy. Mayúscula en nombres propios.</li>
+        </ul>
+      </div>
+      <div style="background: var(--surface); border: 1px solid var(--border); padding: 20px;">
+        <div style="font-size: 8px; letter-spacing: 3px; color: var(--accent); text-transform: uppercase; margin-bottom: 12px; font-weight: 500;">Palabras del universo Modular</div>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px;">
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Ciclo, edición, volumen, temporada</li>
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Progresivo, profundo, nocturno</li>
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Comunidad, local, Santiago del Estero</li>
+          <li style="font-size: 12px; color: var(--silver); display: flex; gap: 8px;"><span style="color: var(--accent);">—</span>Señal, frecuencia, construcción en capas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 09 REGLAS ═══ -->
+  <section class="section" id="reglas">
+    <div class="section-eyebrow">09</div>
+    <h2 class="section-title">Usos correctos e incorrectos</h2>
+    <div class="rules-grid">
+      <div class="rule-block ok">
+        <div class="rule-header ok">Correcto</div>
+        <ul class="rule-list">
+          <li>Logo e isotipo siempre en blanco sobre negro</li>
+          <li>Fondo negro sólido #040404 en todas las piezas</li>
+          <li>Una sola familia tipográfica: Space Grotesk</li>
+          <li>Un solo color de acento por pieza</li>
+          <li>Texto sobre acento siempre en blanco</li>
+          <li>Barra lateral en el color de la edición activa</li>
+          <li>Etiqueta VOL.XX siempre visible</li>
+          <li>Todos los textos en blanco o gris claro sobre negro</li>
+        </ul>
+      </div>
+      <div class="rule-block no">
+        <div class="rule-header no">Incorrecto</div>
+        <ul class="rule-list">
+          <li>Logo o isotipo en color de acento</li>
+          <li>Fondos de color, texturas o degradados</li>
+          <li>Mezclar con otras familias tipográficas</li>
+          <li>Dos o más colores de acento en la misma pieza</li>
+          <li>Texto negro u oscuro sobre fondo negro</li>
+          <li>Efectos: sombra, brillo, contorno, glow</li>
+          <li>Ornamentos, marcos decorativos, ilustraciones</li>
+          <li>Rotar, distorsionar o recortar el isologotipo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 10 EVENTO ═══ -->
+  <section class="section" id="evento">
+    <div class="section-eyebrow">10</div>
+    <h2 class="section-title">Primer evento — Vol.01</h2>
+    <p class="section-body">Estos son los datos del primer episodio del ciclo Modular. Toda pieza de comunicación para este evento debe respetar la identidad visual definida en este documento.</p>
+
+    <div class="event-card">
+      <div class="event-vol">Temporada 01 · Episodio 01</div>
+      <div class="event-title">Lulu Sfeir<br>B2B Agustin Petros</div>
+      <div class="event-sub">+ Gerard Alb</div>
+      <div class="event-details">
+        <div>
+          <div class="event-detail-label">Fecha</div>
+          <div class="event-detail-value">Jueves 30 de Abril de 2026</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Horario</div>
+          <div class="event-detail-value">23:59 hs · Open end</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Lugar</div>
+          <div class="event-detail-value">Complejo Cayococo<br>Santiago del Estero</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Artista principal</div>
+          <div class="event-detail-value">Lulu Sfeir B2B<br>Agustin Petros</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Artista soporte</div>
+          <div class="event-detail-value">Gerard Alb</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Acceso</div>
+          <div class="event-detail-value">Entrada libre</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Color de acento</div>
+          <div class="event-detail-value" style="color: #2A6FFF;">#2A6FFF · Azul T01</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Redes sociales</div>
+          <div class="event-detail-value">@modular.sde</div>
+        </div>
+        <div>
+          <div class="event-detail-label">Género</div>
+          <div class="event-detail-value">Electrónica progresiva</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 11 PROMPTS ═══ -->
+  <section class="section" id="prompts">
+    <div class="section-eyebrow">11</div>
+    <h2 class="section-title">Prompts para generación con IA (Pomelli)</h2>
+    <p class="section-body">Estos prompts están optimizados para usar con Pomelli de Google, luego de que la herramienta haya procesado esta URL como fuente de identidad de marca. Copiar y pegar directamente.</p>
+
+    <!-- PROMPT 1 -->
+    <div class="prompt-tabs">
+      <div class="prompt-tab active">Feed 1:1 · Presentación de marca</div>
+    </div>
+    <div class="prompt-box">
+      <div class="prompt-label">Prompt A — Feed cuadrado · Presentación del ciclo Modular</div>
+      <div class="prompt-text">Genera una imagen para <strong>publicación de feed de Instagram en formato cuadrado 1:1 (1080x1080px)</strong> para el ciclo de música electrónica <strong>Modular</strong>, basándote en la identidad visual definida en este sitio.
+
+<strong>INSTRUCCIONES VISUALES ESTRICTAS:</strong>
+— Fondo negro sólido, color exacto #040404. Sin texturas, sin gradientes, sin efectos.
+— Barra vertical izquierda de 2-3px de ancho en color azul #2A6FFF.
+— Logotipo "MODULAR" en la parte superior izquierda, tipografía bold con tracking amplio, color blanco #FFFFFF.
+— Isotipo (ícono de onda / frecuencia cardíaca) junto al logotipo, en blanco.
+— Esta pieza es de <strong>presentación de marca</strong>, no de un evento específico.
+
+<strong>CONTENIDO DE LA PIEZA:</strong>
+— Etiqueta superior: "TEMPORADA 01" en azul #2A6FFF, mayúscula, tipografía light, letra chica con tracking amplio.
+— Texto principal: "Música electrónica progresiva." en blanco, tipografía bold, tamaño grande.
+— Línea divisoria horizontal fina #1A1A1A.
+— Subtexto: "Santiago del Estero" en gris claro #AAAAAA, tipografía light.
+— Pie de página: "@modular.sde" en gris muy oscuro casi invisible #2A2A2A, tipografía light, letra chica.
+
+<strong>LO QUE NO DEBE APARECER:</strong>
+— Sin fotografías, sin imágenes de fondo, sin ilustraciones.
+— Sin colores distintos al negro, blanco, gris claro y azul #2A6FFF.
+— Sin efectos de brillo, sombra, glow o neón.
+— Sin tipografías distintas a Space Grotesk o similares grotescas geométricas.
+— Sin ornamentos decorativos, sin marcos, sin bordes adicionales.</div>
+      <div class="prompt-note">Usar después de que Pomelli haya procesado esta URL. Si el resultado no respeta el fondo negro puro, agregar al final: "El fondo debe ser negro sólido #040404, sin ninguna textura ni variación de color."</div>
+    </div>
+
+    <!-- PROMPT 2 -->
+    <div class="prompt-tabs" style="margin-top: 24px;">
+      <div class="prompt-tab active">Historia 9:16 · Presentación de marca</div>
+    </div>
+    <div class="prompt-box">
+      <div class="prompt-label">Prompt B — Historia de Instagram · Presentación del ciclo Modular</div>
+      <div class="prompt-text">Genera una imagen para <strong>historia de Instagram en formato vertical 9:16 (1080x1920px)</strong> para el ciclo de música electrónica <strong>Modular</strong>, basándote en la identidad visual definida en este sitio.
+
+<strong>INSTRUCCIONES VISUALES ESTRICTAS:</strong>
+— Fondo negro sólido #040404, sin texturas, sin gradientes.
+— Barra vertical izquierda de 2-3px en azul #2A6FFF recorriendo toda la altura.
+— Línea de progreso muy fina en la parte superior (como barra de historia de Instagram) en azul #2A6FFF, ocupando el 60% del ancho.
+
+<strong>ZONA SUPERIOR (header):</strong>
+— Logotipo "MODULAR" con isotipo a la izquierda, en blanco, tamaño pequeño.
+— A la derecha, texto "VOL.01" en gris oscuro #2A2A2A, letra muy chica.
+
+<strong>ZONA CENTRAL (contenido principal):</strong>
+— Frase en blanco bold: "El negro es el espacio." tipografía grande.
+— Segunda línea en azul #2A6FFF bold: "El color es la señal."
+— Línea divisoria fina #1A1A1A.
+— Texto en gris #AAAAAA light: "Ciclo de música electrónica progresiva."
+
+<strong>ZONA INFERIOR:</strong>
+— "Santiago del Estero" en #AAAAAA, letra mediana.
+— "@modular.sde" en #2A2A2A casi invisible, letra muy chica.
+— "TEMPORADA 01" en azul #2A6FFF, letra chica con mucho tracking.
+
+<strong>LO QUE NO DEBE APARECER:</strong>
+— Sin fotografías ni imágenes de fondo.
+— Sin colores distintos al negro, blanco, grises claros y azul #2A6FFF.
+— Sin efectos, texturas ni ornamentos.</div>
+    </div>
+
+    <!-- PROMPT 3 -->
+    <div class="prompt-tabs" style="margin-top: 24px;">
+      <div class="prompt-tab active">Feed 1:1 · Primer evento Vol.01</div>
+    </div>
+    <div class="prompt-box">
+      <div class="prompt-label">Prompt C — Feed cuadrado · Anuncio del primer evento</div>
+      <div class="prompt-text">Genera una imagen para <strong>publicación de feed de Instagram en formato cuadrado 1:1 (1080x1080px)</strong> anunciando el primer evento del ciclo Modular, <strong>Vol.01</strong>.
+
+<strong>INSTRUCCIONES VISUALES ESTRICTAS:</strong>
+— Fondo negro sólido #040404. Sin texturas ni gradientes.
+— Barra vertical izquierda de 2-3px en azul #2A6FFF.
+— Tipografía: Space Grotesk o equivalente grotesca geométrica en todos los textos.
+
+<strong>CONTENIDO — de arriba hacia abajo:</strong>
+
+Header (parte superior):
+— Isotipo + "MODULAR" en blanco bold con tracking amplio.
+— A la derecha: "TEMPORADA 01" en azul #2A6FFF y "VOL. 01" en gris oscuro, letra muy pequeña.
+
+Cuerpo (zona central):
+— Etiqueta: "LINE-UP · 30 ABRIL" en azul #2A6FFF, letra chica, mucho tracking, mayúscula.
+— Nombre artista principal: "LULU SFEIR B2B AGUSTIN PETROS" en blanco bold, tipografía muy grande, peso máximo, letra dominante.
+— Línea divisoria fina #1A1A1A.
+— Artista soporte: "GERARD ALB" en azul #2A6FFF, tipografía mediana, peso light.
+
+Footer (parte inferior):
+— "COMPLEJO CAYOCOCO · SDE" en gris #AAAAAA, letra pequeña.
+— "JUE 30 ABR · 23:59 · ENTRADA LIBRE" en gris #AAAAAA, letra pequeña.
+— "@modular.sde" en gris casi invisible #2A2A2A, letra mínima.
+
+<strong>LO QUE NO DEBE APARECER:</strong>
+— Sin fotografías, fondos de imagen, ilustraciones.
+— Sin colores adicionales. Solo: negro, blanco, #AAAAAA, #2A6FFF.
+— Sin efectos visuales, sombras, brillos o neón.
+— Sin ornamentos ni marcos decorativos.</div>
+    </div>
+
+    <!-- PROMPT 4 -->
+    <div class="prompt-tabs" style="margin-top: 24px;">
+      <div class="prompt-tab active">Historia 9:16 · Primer evento Vol.01</div>
+    </div>
+    <div class="prompt-box">
+      <div class="prompt-label">Prompt D — Historia de Instagram · Anuncio del primer evento</div>
+      <div class="prompt-text">Genera una imagen para <strong>historia de Instagram en formato vertical 9:16 (1080x1920px)</strong> anunciando el primer evento del ciclo Modular, <strong>Vol.01</strong>, el jueves 30 de abril.
+
+<strong>INSTRUCCIONES VISUALES ESTRICTAS:</strong>
+— Fondo negro sólido #040404.
+— Barra vertical izquierda de 2-3px en azul #2A6FFF recorriendo toda la altura.
+— Barra de progreso muy fina arriba en azul #2A6FFF (55% del ancho).
+
+<strong>ZONA SUPERIOR:</strong>
+— Isotipo + "MODULAR" en blanco, letra pequeña.
+— "VOL.01" en gris #2A2A2A casi invisible, derecha.
+
+<strong>ZONA CENTRAL — el momento principal:</strong>
+— "JUE 30 ABR · COMPLEJO CAYOCOCO" en azul #2A6FFF, letra muy chica con mucho tracking.
+— Línea fina de acento en azul #2A6FFF, 40px de ancho.
+— "ESTA NOCHE" en gris #AAAAAA, letra chica, mayúscula.
+— "LULU SFEIR B2B AGUSTIN PETROS" en blanco bold, letra muy grande, dominante, peso máximo.
+— "GERARD ALB" en azul #2A6FFF, letra mediana, peso light.
+— Línea divisoria fina #1A1A1A.
+— "ENTRADA LIBRE" y "23:59 hs" en gris #AAAAAA, letra pequeña.
+
+<strong>ZONA INFERIOR:</strong>
+— "SANTIAGO DEL ESTERO" en gris #AAAAAA.
+— "@modular.sde" en gris muy oscuro #2A2A2A, mínimo.
+— "TEMPORADA 01" en azul #2A6FFF con mucho tracking.
+
+<strong>LO QUE NO DEBE APARECER:</strong>
+— Sin fotografías, sin fondos de imagen.
+— Solo colores: #040404, #FFFFFF, #AAAAAA, #CCCCCC, #2A6FFF.
+— Sin efectos, sin ornamentos, sin marcos.</div>
+      <div class="prompt-note">Nota para todos los prompts: si Pomelli genera el resultado con fondo de otro color o con efectos no solicitados, agregar al inicio: "Identidad visual estricta según el manual de marca Modular (URL). Respetar exactamente los colores, tipografías y elementos especificados."</div>
+    </div>
+  </section>
+
+</div><!-- /container -->
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">Modular · Manual de marca 2025 · Smart Comm</span>
+    <span class="footer-tag">Santiago del Estero · Argentina</span>
+  </div>
+</footer>
+
+</body>
+</html>
